@@ -1,2 +1,3 @@
 Git helps to track project changes 
 We are learning how to apply git commands 
+the first command is to initialize the directory by applying git init 
